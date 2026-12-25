@@ -27,7 +27,7 @@
 <div align="center">
 
 <br/>
-![Say Hi](say-hi.svg?v=1)
+<img src="say-hi.svg?v=1" alt="Say Hi" />
 
 <p>
   <a href="https://github.com/varunale19">GitHub</a> &nbsp;•&nbsp;
