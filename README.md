@@ -1,18 +1,18 @@
 <div align="center">
 
-![Ale Varun Intro](assets/intro.svg?v=1)
+![Ale Varun Intro](intro.svg?v=1)
 
 <br/>
 
-![Right Now](assets/right-now.svg?v=1)
+![Right Now](right-now.svg?v=1)
 
 <br/>
 
-![Tech Toolkit](assets/toolkit.svg?v=1)
+![Tech Toolkit](toolkit.svg?v=1)
 
 <br/>
 
-![Developer Trading Card](assets/card.svg?v=1)
+![Developer Trading Card](card.svg?v=1)
 
 </div>
 
@@ -27,8 +27,7 @@
 <div align="center">
 
 <br/>
-
-![Say Hi](assets/say-hi.svg?v=1)
+![Say Hi](say-hi.svg?v=1)
 
 <p>
   <a href="https://github.com/varunale19">GitHub</a> &nbsp;•&nbsp;
