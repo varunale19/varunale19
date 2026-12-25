@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Right Now: Building, Learning, Reading">
+  
+  <defs>
+    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#247bff" opacity="0.16"/>
+    </pattern>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="55%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#110b1c"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#247bff"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#ff354f"/>
+    </linearGradient>
+    <linearGradient id="blueRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#247bff"/>
+      <stop offset="100%" stop-color="#ff354f"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#247bff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#247bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed" cx="88%" cy="82%" r="55%">
+      <stop offset="0%" stop-color="#ff354f" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ff354f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <style>
+    .font-main { font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .rn-card {
+      opacity: 1;
+      animation: cardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+    .c1 { animation-delay: 0.1s; }
+    .c2 { animation-delay: 0.35s; }
+    .c3 { animation-delay: 0.6s; }
+    @keyframes cardIn {
+      0% { opacity: 0; transform: translateY(16px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rn-card { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+
+  <rect x="4" y="4" width="892" height="242" rx="22" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2"/>
+  <rect x="5" y="5" width="890" height="240" rx="21" fill="url(#dots)"/>
+  <rect x="5" y="5" width="890" height="240" rx="21" fill="url(#glowBlue)"/>
+  <rect x="5" y="5" width="890" height="240" rx="21" fill="url(#glowRed)"/>
+
+  <!-- Section header -->
+  <text x="36" y="42" class="font-main" font-size="14" font-weight="700" fill="#247bff" letter-spacing="2.4">RIGHT NOW</text>
+  <line x1="138" y1="37" x2="864" y2="37" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Card 1: Building -->
+  <g class="rn-card c1" transform="translate(36, 62)">
+    <rect x="0" y="0" width="260" height="156" rx="16" fill="#0d1528" stroke="#247bff" stroke-opacity="0.7" stroke-width="1.6"/>
+    <rect x="0" y="0" width="260" height="5" rx="2.5" fill="#247bff"/>
+    <rect x="20" y="22" width="40" height="40" rx="10" fill="#13264a" stroke="#247bff" stroke-opacity="0.5"/>
+    <!-- Hammer/Code icon -->
+    <path d="M33 36 L27 42 L33 48 M47 36 L53 42 L47 48 M42 34 L38 50" stroke="#60a5fa" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="72" y="48" class="font-main" font-size="20" font-weight="800" fill="#f1f5f9">Building</text>
+    <text x="20" y="88" class="font-main" font-size="15.5" font-weight="500" fill="#cbd5e1">
+      <tspan x="20" dy="0">AI-powered applications</tspan>
+      <tspan x="20" dy="22">and full-stack projects</tspan>
+      <tspan x="20" dy="22">that solve real problems.</tspan>
+    </text>
+  </g>
+
+  <!-- Card 2: Learning -->
+  <g class="rn-card c2" transform="translate(320, 62)">
+    <rect x="0" y="0" width="260" height="156" rx="16" fill="#0d1528" stroke="url(#borderGrad)" stroke-opacity="0.85" stroke-width="1.6"/>
+    <rect x="0" y="0" width="260" height="5" rx="2.5" fill="url(#blueRed)"/>
+    <rect x="20" y="22" width="40" height="40" rx="10" fill="#1e1b3a" stroke="#7c3aed" stroke-opacity="0.6"/>
+    <!-- Spark/Nodes icon -->
+    <circle cx="40" cy="42" r="4" fill="#c084fc"/>
+    <circle cx="30" cy="34" r="2.2" fill="#247bff"/>
+    <circle cx="50" cy="34" r="2.2" fill="#ff354f"/>
+    <circle cx="30" cy="50" r="2.2" fill="#ff354f"/>
+    <circle cx="50" cy="50" r="2.2" fill="#247bff"/>
+    <path d="M32 35 L38 40 M48 35 L42 40 M32 49 L38 44 M48 49 L42 44" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="72" y="48" class="font-main" font-size="20" font-weight="800" fill="#f1f5f9">Learning</text>
+    <text x="20" y="88" class="font-main" font-size="15.5" font-weight="500" fill="#cbd5e1">
+      <tspan x="20" dy="0">Agentic AI architectures</tspan>
+      <tspan x="20" dy="22">and advanced AI</tspan>
+      <tspan x="20" dy="22">engineering workflows.</tspan>
+    </text>
+  </g>
+
+  <!-- Card 3: Reading -->
+  <g class="rn-card c3" transform="translate(604, 62)">
+    <rect x="0" y="0" width="260" height="156" rx="16" fill="#0d1528" stroke="#ff354f" stroke-opacity="0.7" stroke-width="1.6"/>
+    <rect x="0" y="0" width="260" height="5" rx="2.5" fill="#ff354f"/>
+    <rect x="20" y="22" width="40" height="40" rx="10" fill="#32131f" stroke="#ff354f" stroke-opacity="0.5"/>
+    <!-- Book icon -->
+    <path d="M29 33 H38 A2 2 0 0 1 40 35 V51 A2 2 0 0 0 38 49 H29 Z M51 33 H42 A2 2 0 0 0 40 35 V51 A2 2 0 0 1 42 49 H51 Z" stroke="#ff6b7d" stroke-width="1.9" fill="none" stroke-linejoin="round"/>
+    <text x="72" y="48" class="font-main" font-size="20" font-weight="800" fill="#f1f5f9">Reading</text>
+    <text x="20" y="88" class="font-main" font-size="15.5" font-weight="500" fill="#cbd5e1">
+      <tspan x="20" dy="0">About emerging tech,</tspan>
+      <tspan x="20" dy="22">AI research, and solving</tspan>
+      <tspan x="20" dy="22">DSA challenges daily.</tspan>
+    </text>
+  </g>
+</svg>
